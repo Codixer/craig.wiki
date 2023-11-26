@@ -8,7 +8,7 @@ This guide **expects** you to have knowladge of using linux, I'm writing this pa
 - Ubuntu 22.04 (You can try other Debian based OS's, but this guide was written for Ubuntu 22.04 (WSL2))
 
 # Installation/Configuration
-1.  `mkdir /opt/voice-recording/`
+1.  `mkdir cmkdir /opt/voice-recording/ && cd /opt/voice-recording/`
 2. `apt update && sudo apt upgrade`
 3.  `apt-get install opus-tools build-essential vorbis-tools ffmpeg flac fdkaac zip unzip postgresql redis-server snapd imagemagick nginx`
 4.  https://github.com/nvm-sh/nvm/#install--update-script
